@@ -138,13 +138,13 @@ window.GP = (function () {
         { n: 'The University of Georgia', d: 'Mechanical Engineering, May 2028 | GPA 3.66', f: 'Aerospace Engineering Certificate', st: 'In progress' },
         { n: 'Gwinnett Technical College', d: 'Gas Metal Arc Welder, May 2023 | GPA 3.75', f: 'Trained in both short-circuit and spray transfer MIG welding techniques', st: 'Completed' }];
       // Campus involvement: [organization, when], e.g. ['UGA Rocketry', 'Fall 2025 to now']
-      var INV = [['UGA Rocketry', '[Fall 2025 - Present]'], ['Beginner Rocketry Lead', '[Fall 2025]'], ['American Institute of Aeronautics and Astronautics (AIAA)', '[Spring 2025- Present]'], ['UGA Air Force Reserve Officer Training Corps', '[Fall 2024]']];
+      var INV = [['UGA Rocketry', '[Fall 2025 - Present]'], ['American Institute of Aeronautics and Astronautics (AIAA)', '[Spring 2025 - Present]'], ['Beginner Rocketry Lead', '[Fall 2025]'], ['UGA Air Force Reserve Officer Training Corps (ROTC)', '[Fall 2024]']];
       // Books on the cart: [title, author, why it is there, 'Completed' or 'In progress']
-      var B = [['[Book title]', '[Author]', '[Why it is on your cart.]', 'Completed'], ['[Book title]', '[Author]', '[Why.]', 'In progress'], ['[Book title]', '[Author]', '[Why.]', 'Completed'], ['[Book title]', '[Author]', '[Why.]', 'In progress'], ['[Book title]', '[Author]', '[Why.]', 'Completed']];
+      var B = [['Becoming an Engineer', 'Jake Ryland', 'As a current engineering student, I am always curious to learn more from experienced engineers', 'In-Progress'], ['Surrounded by Idiots', 'Thomas Erikson', 'I wanted to learn more about myself and others. Especially, the various types of communication between different types of people.', 'Completed'], ['The Pyschology ', 'Morgan Housel', 'I wanted to learn more about the various views on finance and money.', 'Completed'], ['Rich Dad, Poor Dad', 'Robert Kiyosaki', 'I wanted to learn more about passive income but also assets versus liabilities.', 'Completed']];
       sheetBody.innerHTML = S.map(function (x) { return '<div class="sp-card"><div class="sp-cardhead"><b>' + x.n + '</b>' + badge(x.st) + '</div><span class="sp-meta">' + x.d + '</span><br>' + x.f + '</div>'; }).join('') +
-        '<h3>Relevant coursework</h3>' + chipsHtml(['[Course]', '[Course]', '[Course]', '[Course]', '[Course]', '[Course]']) +
-        '<h3>Campus involvement</h3><ul class="sp-inv">' + INV.map(function (x) { return '<li><span>' + x[0] + '</span><span class="sp-when">' + x[1] + '</span></li>'; }).join('') + '</ul>' +
-        '<h3>On the cart right now</h3><p class="sp-hint">Tap a book to open it. It lifts off the cart.</p>' +
+        '<h3>RELEVANT COURSEWORK</h3>' + chipsHtml(['Thermodynamics', 'Fluid Mechanics', 'Mechanics of Materials', 'Dynamics', 'Engineering Materials', 'Statics', 'Differential Equations']) +
+        '<h3>CAMPUS INVOLVEMENT</h3><ul class="sp-inv">' + INV.map(function (x) { return '<li><span>' + x[0] + '</span><span class="sp-when">' + x[1] + '</span></li>'; }).join('') + '</ul>' +
+        '<h3>READING LOG</h3><p class="sp-hint">Tap a book to open it. It lifts off the cart.</p>' +
         B.map(function (b) { return '<details class="sp-acc"><summary><span>' + b[0] + ' <span class="sp-meta">' + b[1] + '</span></span>' + badge(b[3]) + '</summary><div class="sp-acc-body">' + b[2] + '</div></details>'; }).join('');
       oneOpen(sheetBody.querySelectorAll('details.sp-acc'), function (idx) { fx.book = [0, 0, 0, 0, 0]; if (idx >= 0) fx.book[idx] = 1; });
     },
