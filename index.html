@@ -22,7 +22,7 @@
   </nav>
 </header>
 
-<p class="intro" id="bio"><span> Welcome to the garage, feel free to look around!<span class="hint"> For background, my engineering journey started here at age 14. This is where I began building projects, including a go-kart. What began as curiosity for how things work has grown into a passion for designing, building, and engineering what's next. </span></span><button type="button" id="more" aria-expanded="false">See more</button></p>
+<p class="intro" id="bio"><span> Welcome to the garage, feel free to look around, or even pet Chubbs.<span class="hint"> For background, my engineering journey started here at age 14. This is where I began using tools and building projects, including a go-kart. What began as curiosity for how things work has grown into a passion for designing, building, and engineering what's next. </span></span><button type="button" id="more" aria-expanded="false">See more</button></p>
 
 <div id="stage">
   <canvas id="c" aria-label="Interactive 3D garage. Click an object to open its page."></canvas>
@@ -61,9 +61,9 @@ window.GP = (function () {
   var TITLES = { projects: 'Projects', experience: 'Experience', education: 'Education', about: 'About me', contact: 'Contact' };
   var SPECS = [
     { k: 'engine', n: 'Engine', t: 'It used a 6.5 HP (212cc) Predator OHV Horizontal Shaft Gas Engine, allowing the go-kart to reach speeds of up to 25 MPH.', p: [-0.9, 1.05, 0] },
-    { k: 'frame', n: 'Frame', t: 'The frame was composed of custom-fabricated 1-inch square metal tubing that was designed to fit the requirements of the go-kart.', p: [1.45, 0.65, 0] },
+    { k: 'frame', n: 'Frame', t: 'The frame used custom-fabricated 1-inch square metal tubing that was designed to fit the requirements of the go-kart.', p: [1.45, 0.65, 0] },
     { k: 'drive', n: 'Drivetrain', t: 'The system utilized a live axle shaft, where the displacement was transfered from the engine shaft via clutch to the axle using a sprocket with a 0.25 inch key.', p: [-1.15, 0.45, 0.25] },
-    { k: 'steer', n: 'Steering', t: 'Steering was controlled using tie Rods Ends attached to threaded rod, that was fastened to spindles that transferred the rotational steering movement to the drivers direction.', p: [0.65, 1.2, 0] },
+    { k: 'steer', n: 'Steering', t: 'Steering was controlled using tie rods ends attached to threaded rod, that was fastened to front spindles that transferred the rotational steering movement to the drivers direction.', p: [0.65, 1.2, 0] },
     { k: 'wheels', n: 'Wheels and brakes', t: 'Ironically, I never got around to installing brakes...', p: [0.85, 0.95, 0.75] }
   ];
   function chipsHtml(a) { return '<div class="sp-chips">' + a.map(function (x) { return '<span>' + x + '</span>'; }).join('') + '</div>'; }
@@ -95,11 +95,11 @@ window.GP = (function () {
     projects: function () {
       // Five projects. n = tab name, st = 'Completed' or 'In progress', img = list of photo paths, t = short description, skills = 3 key skills.
       var P = [
-        { n: 'Go-kart', st: 'Completed', img: [], t: 'Growing up, I always wanted a go kart. Since my parents refused due to their inherent danger, I decided to take it upon myself, like any 14 year old would, to build my own.', skills: ['Mechanical Design', 'Fabrication', 'Automotive Engineering'] },
-        { n: '[Project two]', st: 'In progress', img: [], t: '[One or two sentences about this project and why you built it.]', skills: ['[Key skill 1]', '[Key skill 2]', '[Key skill 3]'] },
-        { n: '[Project three]', st: 'Completed', img: [], t: '[One or two sentences about this project and why you built it.]', skills: ['[Key skill 1]', '[Key skill 2]', '[Key skill 3]'] },
-        { n: '[Project four]', st: 'Completed', img: [], t: '[One or two sentences about this project and why you built it.]', skills: ['[Key skill 1]', '[Key skill 2]', '[Key skill 3]'] },
-        { n: '[Project five]', st: 'In progress', img: [], t: '[One or two sentences about this project and why you built it.]', skills: ['[Key skill 1]', '[Key skill 2]', '[Key skill 3]'] }];
+        { n: 'Go-Kart', st: 'Completed', img: [], t: 'Growing up, I always wanted a go kart. Since my parents refused due to their inherent danger, I decided to take it upon myself, like any 14 year old would, to build my own.', skills: ['Mechanical Design', 'Fabrication', 'Automotive Engineering', 'Power Tools'] },
+        { n: 'UGA Rocketry', st: 'In progress', img: [], t: '[One or two sentences about this project and why you built it.]', skills: ['[Key skill 1]', '[Key skill 2]', '[Key skill 3]'] },
+        { n: 'Foam Football Launcher', st: 'Completed', img: [], t: '[One or two sentences about this project and why you built it.]', skills: ['[Key skill 1]', '[Key skill 2]', '[Key skill 3]'] },
+        { n: 'Mini Sumo Robots', st: 'Completed', img: [], t: '[One or two sentences about this project and why you built it.]', skills: ['[Key skill 1]', '[Key skill 2]', '[Key skill 3]'] },
+        { n: 'High Power Rocket', st: 'In progress', img: [], t: '[One or two sentences about this project and why you built it.]', skills: ['[Key skill 1]', '[Key skill 2]', '[Key skill 3]'] }];
       sheetBody.innerHTML = '<div class="sp-tabs" id="ptabs">' + P.map(function (p, i) { return '<button type="button" aria-pressed="' + (i === 0) + '">' + p.n + '</button>'; }).join('') + '</div><div id="pbody"></div>';
       var tabs = sheetBody.querySelectorAll('#ptabs button'), pbody = document.getElementById('pbody');
       function show(i) {
