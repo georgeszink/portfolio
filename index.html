@@ -138,7 +138,7 @@ window.GP = (function () {
         { n: 'The University of Georgia', d: 'Mechanical Engineering, May 2028 | GPA 3.66', f: 'Aerospace Engineering Certificate', st: 'In progress' },
         { n: 'Gwinnett Technical College', d: 'Gas Metal Arc Welder, May 2023 | GPA 3.75', f: 'Trained in both short-circuit and spray transfer MIG welding techniques', st: 'Completed' }];
       // Campus involvement: [organization, when], e.g. ['UGA Rocketry', 'Fall 2025 to now']
-      var INV = [['x', 'x'], ['[Organization]', '[Spring 2026]'], ['[Organization]', '[Fall 2025 to Spring 2026]'], ['[Organization]', '[Fall 2026]']];
+      var INV = [['UGA Rocketry', '[Fall 2025 - Present]'], ['Beginner Rocketry Lead', '[Fall 2025]'], ['American Institute of Aeronautics and Astronautics (AIAA)', '[Spring 2025- Present]'], ['UGA Air Force Reserve Officer Training Corps', '[Fall 2024]']];
       // Books on the cart: [title, author, why it is there, 'Completed' or 'In progress']
       var B = [['[Book title]', '[Author]', '[Why it is on your cart.]', 'Completed'], ['[Book title]', '[Author]', '[Why.]', 'In progress'], ['[Book title]', '[Author]', '[Why.]', 'Completed'], ['[Book title]', '[Author]', '[Why.]', 'In progress'], ['[Book title]', '[Author]', '[Why.]', 'Completed']];
       sheetBody.innerHTML = S.map(function (x) { return '<div class="sp-card"><div class="sp-cardhead"><b>' + x.n + '</b>' + badge(x.st) + '</div><span class="sp-meta">' + x.d + '</span><br>' + x.f + '</div>'; }).join('') +
