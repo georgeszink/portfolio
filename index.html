@@ -22,7 +22,7 @@
   </nav>
 </header>
 
-<p class="intro" id="bio"><span> Welcome to the garage, feel free to look around, or even pet Chubbs.<span class="hint"> For background, my engineering journey started here at age 14. This is where I began using tools and building projects, including a go-kart. What began as curiosity for how things work has grown into a passion for designing, building, and engineering what's next. </span></span><button type="button" id="more" aria-expanded="false">See More</button></p>
+<p class="intro" id="bio"><span> Welcome to the garage, feel free to look around, or even pet the dog, Chubbs.<span class="hint"> For background, my engineering journey started here at age 14. This is where I began using tools and building projects, including a go-kart. What began as curiosity for how things work has grown into a passion for designing, building, and engineering what's next. </span></span><button type="button" id="more" aria-expanded="false">See More</button></p>
 
 <div id="stage">
   <canvas id="c" aria-label="Interactive 3D garage. Click an object to open its page."></canvas>
@@ -62,7 +62,7 @@ window.GP = (function () {
   var SPECS = [
     { k: 'engine', n: 'Engine', t: 'It used a 6.5 HP (212cc) Predator OHV Horizontal Shaft Gas Engine, allowing the go-kart to reach speeds of up to 25 MPH.', p: [-0.9, 1.05, 0] },
     { k: 'frame', n: 'Frame', t: 'The frame used custom-fabricated 1-inch square metal tubing that was designed to fit the requirements of the go-kart.', p: [1.45, 0.65, 0] },
-    { k: 'drive', n: 'Drivetrain', t: 'The system utilized a live axle shaft, where the displacement was transfered from the engine shaft via clutch to the axle using a sprocket with a 0.25 inch key.', p: [-1.15, 0.45, 0.25] },
+    { k: 'drive', n: 'Drivetrain', t: 'The system utilized a live axle shaft, where the displacement was transfered from the engine shaft via clutch and chain to the axle using a sprocket with a 0.25 inch key.', p: [-1.15, 0.45, 0.25] },
     { k: 'steer', n: 'Steering', t: 'Steering was controlled using tie rods ends attached to threaded rod, that was fastened to front spindles that transferred the rotational steering movement to the drivers direction.', p: [0.65, 1.2, 0] },
     { k: 'wheels', n: 'Wheels and brakes', t: 'Ironically, I never got around to installing brakes...', p: [0.85, 0.95, 0.75] }
   ];
@@ -95,13 +95,13 @@ window.GP = (function () {
     projects: function () {
       // Seven projects. n = tab name, st = 'Completed' or 'In progress', img = list of photo paths, t = short description, skills = key skills, specs = tabs people can open (n = title, t = detail).
       var P = [
-        { n: 'Go-Kart', st: 'Completed', img: [], t: 'Growing up, I always wanted a go kart. Since my parents refused due to their inherent danger, I decided to take it upon myself, like any 14 year old would, to build my own.', skills: ['Mechanical Design', 'Fabrication', 'Automotive Engineering', 'Power Tools'], sh: 'How the Kart Works', specs: SPECS },
-        { n: 'UGA Rocketry', st: 'In progress', img: [], t: '[One or two sentences about this project and why you built it.]', skills: ['[Key skill 1]', '[Key skill 2]', '[Key skill 3]'], specs: [{ n: '[Spec one]', t: '[Short detail.]' }, { n: '[Spec two]', t: '[Short detail.]' }, { n: '[Spec three]', t: '[Short detail.]' }] },
+        { n: 'Go-Kart', st: 'Completed', img: [], t: 'Growing up, I always wanted a go kart. Since my parents refused due to their inherent danger, I decided to take it upon myself, like any 14 year old would, to build my own.', skills: ['Mechanical Design', 'Fabrication', 'Automotive Engineering', 'Power Tools', 'Powertrain', 'Troubleshooting', 'Systems Engineering'], sh: 'How the Kart Works', specs: SPECS },
+        { n: 'UGA Rocketry Canards', st: 'In Progress', img: [], t: 'Designing and analyzing an active roll-control canard system for a collegiate high-power rocket, performing aerodynamic calculations, structural analysis, and mechanical integration to develop an independently actuated flight-control system', skills: ['Stress Analysis', 'Systems Engineering', 'Computer-aided Design (CAD)', 'Technical Documentation', 'Calculations', 'Material Selection'], specs: [{ n: 'Unison Actuation', t: 'Using a central servo motor and linkage system, one motor actuates all three canards.'}] },
         { n: 'Foam Football Launcher', st: 'Completed', img: [], t: '[One or two sentences about this project and why you built it.]', skills: ['[Key skill 1]', '[Key skill 2]', '[Key skill 3]'], specs: [{ n: '[Spec one]', t: '[Short detail.]' }, { n: '[Spec two]', t: '[Short detail.]' }, { n: '[Spec three]', t: '[Short detail.]' }] },
         { n: 'Mini Sumo Robots', st: 'Completed', img: [], t: '[One or two sentences about this project and why you built it.]', skills: ['[Key skill 1]', '[Key skill 2]', '[Key skill 3]'], specs: [{ n: '[Spec one]', t: '[Short detail.]' }, { n: '[Spec two]', t: '[Short detail.]' }, { n: '[Spec three]', t: '[Short detail.]' }] },
         { n: 'High Power Rocket', st: 'In progress', img: [], t: '[One or two sentences about this project and why you built it.]', skills: ['[Key skill 1]', '[Key skill 2]', '[Key skill 3]'], specs: [{ n: '[Spec one]', t: '[Short detail.]' }, { n: '[Spec two]', t: '[Short detail.]' }, { n: '[Spec three]', t: '[Short detail.]' }] },
         { n: 'Welding', st: 'Completed', img: [], t: '[One or two sentences about this project and why you built it.]', skills: ['[Key skill 1]', '[Key skill 2]', '[Key skill 3]'], specs: [{ n: '[Spec one]', t: '[Short detail.]' }, { n: '[Spec two]', t: '[Short detail.]' }, { n: '[Spec three]', t: '[Short detail.]' }] },
-        { n: 'UGA Rocketry', st: 'In progress', img: [], t: '[One or two sentences about this project and why you built it.]', skills: ['[Key skill 1]', '[Key skill 2]', '[Key skill 3]'], specs: [{ n: '[Spec one]', t: '[Short detail.]' }, { n: '[Spec two]', t: '[Short detail.]' }, { n: '[Spec three]', t: '[Short detail.]' }] }];
+        { n: 'UGA Rocketry Payload', st: 'In progress', img: [], t: '[One or two sentences about this project and why you built it.]', skills: ['[Key skill 1]', '[Key skill 2]', '[Key skill 3]'], specs: [{ n: '[Spec one]', t: '[Short detail.]' }, { n: '[Spec two]', t: '[Short detail.]' }, { n: '[Spec three]', t: '[Short detail.]' }] }];
       sheetBody.innerHTML = '<div class="sp-tabs" id="ptabs">' + P.map(function (p, i) { return '<button type="button" aria-pressed="' + (i === 0) + '">' + p.n + '</button>'; }).join('') + '</div><div id="pbody"></div>';
       var tabs = sheetBody.querySelectorAll('#ptabs button'), pbody = document.getElementById('pbody');
       function show(i) {
