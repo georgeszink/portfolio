@@ -135,10 +135,10 @@ window.GP = (function () {
     education: function () {
       // Schools: st = 'Completed' or 'In progress'. Add or remove lines to change how many show.
       var S = [
-        { n: 'The University of Georgia', d: 'Mechanical Engineering, May 2028 | GPA 3.66', f: 'Aerospace Engineering and Applications Concentraion', st: 'In progress' },
-        { n: 'Gwinnett Technical College', d: 'Gas Metal Arc Welder, May 2023', f: 'Trained in both short-circuit and spray transfer MIG welding techniques', st: 'Completed' }];
+        { n: 'The University of Georgia', d: 'Mechanical Engineering, May 2028 | GPA 3.66', f: 'Aerospace Engineering Certificate', st: 'In progress' },
+        { n: 'Gwinnett Technical College', d: 'Gas Metal Arc Welder, May 2023 | GPA 3.75', f: 'Trained in both short-circuit and spray transfer MIG welding techniques', st: 'Completed' }];
       // Campus involvement: [organization, when], e.g. ['UGA Rocketry', 'Fall 2025 to now']
-      var INV = [['[Organization]', '[Fall 2025]'], ['[Organization]', '[Spring 2026]'], ['[Organization]', '[Fall 2025 to Spring 2026]'], ['[Organization]', '[Fall 2026]']];
+      var INV = [['x', 'x'], ['[Organization]', '[Spring 2026]'], ['[Organization]', '[Fall 2025 to Spring 2026]'], ['[Organization]', '[Fall 2026]']];
       // Books on the cart: [title, author, why it is there, 'Completed' or 'In progress']
       var B = [['[Book title]', '[Author]', '[Why it is on your cart.]', 'Completed'], ['[Book title]', '[Author]', '[Why.]', 'In progress'], ['[Book title]', '[Author]', '[Why.]', 'Completed'], ['[Book title]', '[Author]', '[Why.]', 'In progress'], ['[Book title]', '[Author]', '[Why.]', 'Completed']];
       sheetBody.innerHTML = S.map(function (x) { return '<div class="sp-card"><div class="sp-cardhead"><b>' + x.n + '</b>' + badge(x.st) + '</div><span class="sp-meta">' + x.d + '</span><br>' + x.f + '</div>'; }).join('') +
@@ -152,9 +152,9 @@ window.GP = (function () {
       // One photo per tab, e.g. 'photos/me.jpg' (upload it to the photos folder). Leave '' to show a placeholder.
       var IMG = { story: '', facts: '', interests: '', dog: '' };
       var T = [['Story', '<p>[Two or three sentences on how you got into engineering, for example the first thing you took apart or built.]</p><p>[Two or three sentences on what you are studying and what you want to do next.]</p>'],
-               ['Quick facts', '<div class="sp-card"><dl class="sp-dl"><dt>School</dt><dd>[University]</dd><dt>Major</dt><dd>[Major]</dd><dt>Graduating</dt><dd>[Month Year]</dd><dt>Based in</dt><dd>[City, State]</dd><dt>Looking for</dt><dd>[Internship or co-op type]</dd></dl></div>'],
+               ['Quick Facts', '<div class="sp-card"><dl class="sp-dl"><dt>School</dt><dd>[University]</dd><dt>Major</dt><dd>[Major]</dd><dt>Graduating</dt><dd>[Month Year]</dd><dt>Based in</dt><dd>[City, State]</dd><dt>Looking for</dt><dd>[Internship or co-op type]</dd></dl></div>'],
                ['Interests', '<p>[One line on what you do outside of class.]</p>' + chipsHtml(['[Interest 1]', '[Interest 2]', '[Interest 3]', '[Interest 4]', '[Interest 5]', '[Interest 6]', '[Interest 7]', '[Interest 8]', '[Interest 9]', '[Interest 10]', '[Interest 11]', '[Interest 12]', '[Interest 13]', '[Interest 14]', '[Interest 15]'])],
-               ['The dog', '<p>Yes, the golden retriever is real. [Name] supervises every project and walks laps around the shop. The camera is following [Name] right now.</p>']];
+               ['The Dog', '<p>Yes, the golden retriever is real. Chubbs is my childhood dog, and she supervises every project, making the best project manager.</p>']];
       sheetBody.innerHTML = '<div class="sp-tabs" id="atabs">' + T.map(function (t, i) { return '<button type="button" aria-pressed="' + (i === 0) + '">' + t[0] + '</button>'; }).join('') + '</div><div id="abody"></div>';
       var tabs = sheetBody.querySelectorAll('#atabs button'), ab = document.getElementById('abody');
       function show(i) { pressed(tabs, i); var im = IMG[['story', 'facts', 'interests', 'dog'][i]]; ab.innerHTML = photosHtml(im ? [im] : [], T[i][0]) + T[i][1]; wirePhotos(ab); fx.follow = (i === 3); fx.wave = (i !== 3); }
