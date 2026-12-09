@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>George Szink | Engineering Portfolio</title>
-<meta name="description" content="Portfolio of George Szink: engineering projects built in the garage, starting with a go-kart.">
+<meta name="description" content="Portfolio of George Szink">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
@@ -22,7 +22,7 @@
   </nav>
 </header>
 
-<p class="intro" id="bio"><span> Welcome to the garage. Feel free to look around!. <span class="hint"> For background, my engineering journey started here at age 14. This is where I began building projects, including a go kart. What began as curiosity for how things work has grown into a passion for designing, building, and engineering what's next. </span></span><button type="button" id="more" aria-expanded="false">See more</button></p>
+<p class="intro" id="bio"><span> Welcome to the garage, feel free to look around!<span class="hint"> For background, my engineering journey started here at age 14. This is where I began building projects, including a go-kart. What began as curiosity for how things work has grown into a passion for designing, building, and engineering what's next. </span></span><button type="button" id="more" aria-expanded="false">See more</button></p>
 
 <div id="stage">
   <canvas id="c" aria-label="Interactive 3D garage. Click an object to open its page."></canvas>
@@ -33,14 +33,14 @@
 </div>
 
 <aside id="sheet" class="sheet" role="dialog" aria-labelledby="sheetTitle" tabindex="-1" hidden>
-  <div class="sheet-head"><h2 id="sheetTitle"></h2><button id="sheetClose" type="button"><span class="t3d">Back to garage</span><span class="tpl">Back</span></button></div>
+  <div class="sheet-head"><h2 id="sheetTitle"></h2><button id="sheetClose" type="button"><span class="t3d">Back to Garage</span><span class="tpl">Back</span></button></div>
   <div id="sheetBody" class="sheet-body"></div>
 </aside>
 
 <div class="dock">
   <div class="dockbtns">
-    <button id="reset" type="button">Reset view</button>
-    <a href="#" id="plainBtn">Use the plain version</a>
+    <button id="reset" type="button">Reset View</button>
+    <a href="#" id="plainBtn">Use the Mobile Version</a>
   </div>
 </div>
 
@@ -60,11 +60,11 @@ window.GP = (function () {
   var api = { fx: fx, view: null, onOpen: null };
   var TITLES = { projects: 'Projects', experience: 'Experience', education: 'Education', about: 'About me', contact: 'Contact' };
   var SPECS = [
-    { k: 'engine', n: 'Engine', t: '6.5 HP (212cc) OHV Horizontal Shaft Gas Engine', p: [-0.9, 1.05, 0] },
-    { k: 'frame', n: 'Frame', t: 'Custom fabricated 1-inch square metal tube frame ', p: [1.45, 0.65, 0] },
-    { k: 'drive', n: 'Drivetrain', t: 'Live Axle shaft with 0.25 inch keyed shaft', p: [-1.15, 0.45, 0.25] },
-    { k: 'steer', n: 'Steering', t: 'Controlled using tie Rods Ends attached to threaded rod and spindles', p: [0.65, 1.2, 0] },
-    { k: 'wheels', n: 'Wheels and brakes', t: 'Never got around to installing brakes...', p: [0.85, 0.95, 0.75] }
+    { k: 'engine', n: 'Engine', t: 'It used a 6.5 HP (212cc) Predator OHV Horizontal Shaft Gas Engine, allowing the go-kart to reach speeds of up to 25 MPH.', p: [-0.9, 1.05, 0] },
+    { k: 'frame', n: 'Frame', t: 'The frame was composed of custom-fabricated 1-inch square metal tubing that was designed to fit the requirements of the go-kart.', p: [1.45, 0.65, 0] },
+    { k: 'drive', n: 'Drivetrain', t: 'The system utilized a live axle shaft, where the displacement was transfered from the engine shaft via clutch to the axle using a sprocket with a 0.25 inch key.', p: [-1.15, 0.45, 0.25] },
+    { k: 'steer', n: 'Steering', t: 'Steering was controlled using tie Rods Ends attached to threaded rod, that was fastened to spindles that transferred the rotational steering movement to the drivers direction.', p: [0.65, 1.2, 0] },
+    { k: 'wheels', n: 'Wheels and brakes', t: 'Ironically, I never got around to installing brakes...', p: [0.85, 0.95, 0.75] }
   ];
   function chipsHtml(a) { return '<div class="sp-chips">' + a.map(function (x) { return '<span>' + x + '</span>'; }).join('') + '</div>'; }
   function pressed(btns, i) { btns.forEach(function (b, j) { b.setAttribute('aria-pressed', j === i ? 'true' : 'false'); }); }
