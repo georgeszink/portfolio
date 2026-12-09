@@ -60,11 +60,11 @@ window.GP = (function () {
   var api = { fx: fx, view: null, onOpen: null };
   var TITLES = { projects: 'Projects', experience: 'Experience', education: 'Education', about: 'About me', contact: 'Contact' };
   var SPECS = [
-    { k: 'engine', n: 'Engine', t: '[Make, size and horsepower, and why you chose it.]', p: [-0.9, 1.05, 0] },
-    { k: 'frame', n: 'Frame', t: '[Material, tube sizes, and how you designed and welded it.]', p: [1.45, 0.65, 0] },
-    { k: 'drive', n: 'Drivetrain', t: '[Chain, sprockets and gear ratio.]', p: [-1.15, 0.45, 0.25] },
-    { k: 'steer', n: 'Steering', t: '[Steering geometry and what you tuned.]', p: [0.65, 1.2, 0] },
-    { k: 'wheels', n: 'Wheels and brakes', t: '[Tires, brake type and stopping power.]', p: [0.85, 0.95, 0.75] }
+    { k: 'engine', n: 'Engine', t: '6.5 HP (212cc) OHV Horizontal Shaft Gas Engine', p: [-0.9, 1.05, 0] },
+    { k: 'frame', n: 'Frame', t: 'Custom fabricated 1-inch square metal tube frame ', p: [1.45, 0.65, 0] },
+    { k: 'drive', n: 'Drivetrain', t: 'Live Axle shaft with 0.25 inch keyed shaft', p: [-1.15, 0.45, 0.25] },
+    { k: 'steer', n: 'Steering', t: 'Controlled using tie Rods Ends attached to threaded rod and spindles', p: [0.65, 1.2, 0] },
+    { k: 'wheels', n: 'Wheels and brakes', t: 'Never got around to installing brakes...', p: [0.85, 0.95, 0.75] }
   ];
   function chipsHtml(a) { return '<div class="sp-chips">' + a.map(function (x) { return '<span>' + x + '</span>'; }).join('') + '</div>'; }
   function pressed(btns, i) { btns.forEach(function (b, j) { b.setAttribute('aria-pressed', j === i ? 'true' : 'false'); }); }
