@@ -58,7 +58,7 @@ window.GP = (function () {
       sheetBody = document.getElementById('sheetBody'), closeBtn = document.getElementById('sheetClose');
   var fx = { drawer: [0, 0, 0], book: [0, 0, 0, 0, 0], door: 0, follow: false, wave: false };
   var api = { fx: fx, view: null, onOpen: null };
-  var TITLES = { projects: 'Projects', experience: 'Experience', education: 'Education', about: 'About me', contact: 'Contact' };
+  var TITLES = { projects: 'Projects', experience: 'Experience', education: 'Education', about: 'About Me', contact: 'Contact' };
   var SPECS = [
     { k: 'engine', n: 'Engine', t: 'It used a 6.5 HP (212cc) Predator OHV Horizontal Shaft Gas Engine, allowing the go-kart to reach speeds of up to 25 MPH.', p: [-0.9, 1.05, 0] },
     { k: 'frame', n: 'Frame', t: 'The frame used custom-fabricated 1-inch square metal tubing that was designed to fit the requirements of the go-kart.', p: [1.45, 0.65, 0] },
@@ -100,8 +100,8 @@ window.GP = (function () {
         { n: 'Foam Football Launcher', st: 'Completed', img: [], t: '[One or two sentences about this project and why you built it.]', skills: ['[Key skill 1]', '[Key skill 2]', '[Key skill 3]'], specs: [{ n: '[Spec one]', t: '[Short detail.]' }, { n: '[Spec two]', t: '[Short detail.]' }, { n: '[Spec three]', t: '[Short detail.]' }] },
         { n: 'Mini Sumo Robots', st: 'Completed', img: [], t: '[One or two sentences about this project and why you built it.]', skills: ['[Key skill 1]', '[Key skill 2]', '[Key skill 3]'], specs: [{ n: '[Spec one]', t: '[Short detail.]' }, { n: '[Spec two]', t: '[Short detail.]' }, { n: '[Spec three]', t: '[Short detail.]' }] },
         { n: 'High Power Rocket', st: 'In progress', img: [], t: '[One or two sentences about this project and why you built it.]', skills: ['[Key skill 1]', '[Key skill 2]', '[Key skill 3]'], specs: [{ n: '[Spec one]', t: '[Short detail.]' }, { n: '[Spec two]', t: '[Short detail.]' }, { n: '[Spec three]', t: '[Short detail.]' }] },
-        { n: '[Project six]', st: 'Completed', img: [], t: '[One or two sentences about this project and why you built it.]', skills: ['[Key skill 1]', '[Key skill 2]', '[Key skill 3]'], specs: [{ n: '[Spec one]', t: '[Short detail.]' }, { n: '[Spec two]', t: '[Short detail.]' }, { n: '[Spec three]', t: '[Short detail.]' }] },
-        { n: '[Project seven]', st: 'In progress', img: [], t: '[One or two sentences about this project and why you built it.]', skills: ['[Key skill 1]', '[Key skill 2]', '[Key skill 3]'], specs: [{ n: '[Spec one]', t: '[Short detail.]' }, { n: '[Spec two]', t: '[Short detail.]' }, { n: '[Spec three]', t: '[Short detail.]' }] }];
+        { n: 'Welding', st: 'Completed', img: [], t: '[One or two sentences about this project and why you built it.]', skills: ['[Key skill 1]', '[Key skill 2]', '[Key skill 3]'], specs: [{ n: '[Spec one]', t: '[Short detail.]' }, { n: '[Spec two]', t: '[Short detail.]' }, { n: '[Spec three]', t: '[Short detail.]' }] },
+        { n: 'UGA Rocketry', st: 'In progress', img: [], t: '[One or two sentences about this project and why you built it.]', skills: ['[Key skill 1]', '[Key skill 2]', '[Key skill 3]'], specs: [{ n: '[Spec one]', t: '[Short detail.]' }, { n: '[Spec two]', t: '[Short detail.]' }, { n: '[Spec three]', t: '[Short detail.]' }] }];
       sheetBody.innerHTML = '<div class="sp-tabs" id="ptabs">' + P.map(function (p, i) { return '<button type="button" aria-pressed="' + (i === 0) + '">' + p.n + '</button>'; }).join('') + '</div><div id="pbody"></div>';
       var tabs = sheetBody.querySelectorAll('#ptabs button'), pbody = document.getElementById('pbody');
       function show(i) {
@@ -135,8 +135,8 @@ window.GP = (function () {
     education: function () {
       // Schools: st = 'Completed' or 'In progress'. Add or remove lines to change how many show.
       var S = [
-        { n: '[University]', d: '[Degree], expected [Month Year] | GPA [x.xx]', f: '[One line on your focus, such as a concentration or minor.]', st: 'In progress' },
-        { n: '[Welding school or program]', d: '[Welding certificate], [Month Year]', f: '[One line on what you trained in, such as MIG, TIG and stick welding.]', st: 'Completed' }];
+        { n: 'The University of Georgia', d: 'Mechanical Engineering, May 2028 | GPA 3.66', f: 'Aerospace Engineering and Applications Concentraion', st: 'In progress' },
+        { n: 'Gwinnett Technical College', d: 'Gas Metal Arc Welder, May 2023', f: 'Trained in both short-circuit and spray transfer MIG welding techniques', st: 'Completed' }];
       // Campus involvement: [organization, when], e.g. ['UGA Rocketry', 'Fall 2025 to now']
       var INV = [['[Organization]', '[Fall 2025]'], ['[Organization]', '[Spring 2026]'], ['[Organization]', '[Fall 2025 to Spring 2026]'], ['[Organization]', '[Fall 2026]']];
       // Books on the cart: [title, author, why it is there, 'Completed' or 'In progress']
