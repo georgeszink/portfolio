@@ -190,7 +190,7 @@ window.GP = (function () {
       sheetBody.innerHTML = S.map(function (x) { return '<div class="sp-card sp-school"><div class="sp-cardhead"><b>' + x.n + '</b>' + badge(x.st) + '</div><div class="sp-deg">' + x.d + '</div><p class="sp-ctx">' + x.f + '</p></div>'; }).join('') +
         '<h3>Relevant Coursework</h3>' + chipsHtml(['Thermodynamics', 'Fluid Mechanics', 'Mechanics of Materials', 'Dynamics', 'Engineering Materials', 'Statics', 'Differential Equations', 'Calculus', 'Engineering Design and Graphics'], true) +
         '<h3>Campus Involvement</h3><ul class="sp-inv">' + INV.map(function (x) { return '<li><span class="sp-org">' + x[0] + '</span><span class="sp-when">' + x[1] + '</span></li>'; }).join('') + '</ul>' +
-        '<h3>Reading Log</h3><p class="sp-hint">Tap a book to open it. It lifts off the cart.</p>' +
+        '<h3>Reading Log</h3><p class="sp-hint">See my recent reads, the books lift off the cart.</p>' +
         B.map(function (b) { return '<details class="sp-acc"><summary><span class="sp-bk"><b>' + b[0] + '</b><span class="sp-meta">' + b[1] + '</span></span>' + badge(b[3]) + '</summary><div class="sp-acc-body">' + b[2] + '</div></details>'; }).join('');
       oneOpen(sheetBody.querySelectorAll('details.sp-acc'), function (idx) { fx.book = [0, 0, 0, 0, 0]; if (idx >= 0) fx.book[idx] = 1; });
     },
