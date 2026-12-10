@@ -57,7 +57,7 @@
   </nav>
 </header>
 
-<p class="intro" id="bio"><span>Welcome to the garage! Feel free to look around, or even pet the dog, Chubbs.<span class="hint"> For background, my engineering journey started here at age 14. This is where I began using tools and building projects, including a go-kart. What began as curiosity for how things work has grown into a passion for designing, building, and engineering what's next. </span></span><button type="button" id="more" aria-expanded="false">See More</button></p>
+<p class="intro" id="bio"><span>Welcome to the garage! Feel free to look around, or even pet my dog, Chubbs.<span class="hint"> For background, my engineering journey started here at age 14. This is where I began using tools and building projects, including a go-kart. What began as curiosity for how things work has grown into a passion for designing, building, and engineering what's next. </span></span><button type="button" id="more" aria-expanded="false">See More</button></p>
 
 <div id="stage">
   <canvas id="c" aria-label="Interactive 3D garage. Click an object to open its page."></canvas>
@@ -171,8 +171,9 @@ window.GP = (function () {
       // Jobs, newest first: o = company, r = job title, d = dates, t = short description, s = tags.
       // Up to three jobs (the tool chest has three drawers). To add one, copy a line, paste it below, and edit it.
       var J = [
-        { o: 'Porsche Cars North America', r: 'Quality Engineering Intern', d: 'January 2026 – July 2026', t: '[A short description of what you worked on and what you achieved, with a number if you have one.]', s: ['[Tag]', '[Tag]', '[Tag]'] },
-        { o: 'Accurus Aerospace', r: 'Quality Engineering Intern', d: 'August 2025 – December 2025', t: '[A short description of what you worked on and what you achieved, with a number if you have one.]', s: ['[Tag]', '[Tag]', '[Tag]'] }
+        { o: 'Porsche Cars North America', r: 'Quality Engineering Intern', d: 'Jan 2026 – Jul 2026', t: '[A short description of what you worked on and what you achieved, with a number if you have one.]', s: ['[Tag]', '[Tag]', '[Tag]'] },
+        { o: 'Accurus Aerospace', r: 'Quality Engineering Intern', d: 'Aug 2025 – Dec 2025', t: '[A short description of what you worked on and what you achieved, with a number if you have one.]', s: ['[Tag]', '[Tag]', '[Tag]'] },
+        { o: 'Costco Wholesale', r: 'Stocker', d: 'Jun 2022 – Present', t: '[A short description of what you worked on and what you achieved, with a number if you have one.]', s: ['[Tag]', '[Tag]', '[Tag]'] }
       ];
       sheetBody.innerHTML = J.map(function (j, i) {
         return '<div class="sp-card sp-school sp-job" tabindex="0"><div class="sp-cardhead"><b>' + j.o + '</b></div><div class="sp-deg">' + j.r + ' | ' + j.d + '</div><p class="sp-ctx">' + j.t + '</p>' + chipsHtml(j.s) + '</div>';
