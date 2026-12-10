@@ -171,9 +171,9 @@ window.GP = (function () {
       // Jobs, newest first: o = company, r = job title, d = dates, t = short description, s = tags.
       // Up to three jobs (the tool chest has three drawers). To add one, copy a line, paste it below, and edit it.
       var J = [
-        { o: 'Porsche Cars North America', r: 'Quality Engineering Intern', d: 'Jan 2026 – Jul 2026', t: 'Supported quality engineering opertations for Porsche Cars North America at their headquarters in Atlanta, Georgia. I helped analyze vehicle repair data to identify roccuring issues and support corrective action. I collaborated with cross-functional teams and Porsche Germany to investigate component level concerns, evaluate technical documentation, and communicate field findings.', s: ['Automotive Engineering', 'Problem-Solving', 'Root Cause Analysis (RCA)', 'Corrective Action'] },
-        { o: 'Accurus Aerospace', r: 'Quality Engineering Intern', d: 'Aug 2025 – Dec 2025', t: '[A short description of what you worked on and what you achieved, with a number if you have one.]', s: ['[Tag]', '[Tag]', '[Tag]'] },
-        { o: 'Costco Wholesale', r: 'Stocker', d: 'Jun 2022 – Present', t: '[A short description of what you worked on and what you achieved, with a number if you have one.]', s: ['[Tag]', '[Tag]', '[Tag]'] }
+        { o: 'Porsche Cars North America', r: 'Quality Engineering Intern', d: 'Jan 2026 – Jul 2026', t: 'Supported quality engineering opertations for Porsche Cars North America at their headquarters in Atlanta, Georgia. I helped analyze vehicle repair data to identify roccuring issues and support corrective action. I collaborated with cross-functional teams and Porsche Germany to investigate component level concerns, evaluate technical documentation, and communicate field findings.', s: ['Automotive Engineering', 'Vehicle Testing', 'Root Cause Analysis (RCA)', 'Corrective Action'] },
+        { o: 'Accurus Aerospace', r: 'Quality Engineering Intern', d: 'Aug 2025 – Dec 2025', t: 'description', s: ['Manufacturing', 'Quality Assurance', 'Data Analysis', 'Technical Documentation'] },
+        { o: 'Costco Wholesale', r: 'Stocker', d: 'Jun 2022 – Present', t: 'description', s: ['Work Ethic', 'Adaptability', 'Accountability', 'Physical Labor'] }
       ];
       sheetBody.innerHTML = J.map(function (j, i) {
         return '<div class="sp-card sp-school sp-job" tabindex="0"><div class="sp-cardhead"><b>' + j.o + '</b></div><div class="sp-deg">' + j.r + ' | ' + j.d + '</div><p class="sp-ctx">' + j.t + '</p>' + chipsHtml(j.s) + '</div>';
