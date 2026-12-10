@@ -60,11 +60,11 @@ window.GP = (function () {
   var api = { fx: fx, view: null, onOpen: null };
   var TITLES = { projects: 'Projects', experience: 'Experience', education: 'Education', about: 'About Me', contact: 'Contact' };
   var SPECS = [
-    { k: 'engine', n: 'Engine', t: 'A 6.5 HP (212cc) Predator OHV horizontal-shaft engine powers the kart. The setup uses a centrifugal clutch to transfer power to the rear axle through a chain and sprocket.', p: [-0.9, 1.05, 0] },
+    { k: 'engine', n: 'Engine', t: 'A 6.5 HP (212cc) Predator OHV horizontal-shaft engine powers the kart.', p: [-0.9, 1.05, 0] },
     { k: 'frame', n: 'Frame', t: 'The chassis was fabricated from 1-inch square steel tubing and built around the engine, drivetrain, steering, and driver packaging.', p: [1.45, 0.65, 0] },
     { k: 'drive', n: 'Drivetrain', t: 'A centrifugal clutch drives the live rear axle through a chain and sprocket system. The axle transfers engine power to the rear wheels.', p: [-1.15, 0.45, 0.25] },
     { k: 'steer', n: 'Steering', t: 'The steering system uses threaded rod and tie-rod ends connected to the front spindles, translating steering input into wheel movement.', p: [0.65, 1.2, 0] },
-    { k: 'wheels', n: 'Wheels and Brakes', t: 'The kart was built and driven, but the brake system was not completed as part of the original project.', p: [0.85, 0.95, 0.75] }
+    { k: 'wheels', n: 'Wheels and Brakes', t: 'Ironically, I never got around to installing the brakes...', p: [0.85, 0.95, 0.75] }
   ];
   function chipsHtml(a, wide) { return '<div class="sp-chips' + (wide ? ' wide' : '') + '">' + a.map(function (x) { return '<span>' + x + '</span>'; }).join('') + '</div>'; }
   function pressed(btns, i) { btns.forEach(function (b, j) { b.setAttribute('aria-pressed', j === i ? 'true' : 'false'); }); }
