@@ -165,8 +165,8 @@ window.GP = (function () {
     },
     experience: function () {
       var J = [
-        { r: '[Role title]', o: '[Organization]', d: '[Start] to [End]', b: ['[What you built or improved, with a number if you have one.]', '[Another result.]', '[What you took ownership of.]'], s: ['[Tool or skill]', '[Tool or skill]'] },
-        { r: '[Role title]', o: '[Organization]', d: '[Start] to [End]', b: ['[Result.]', '[Result.]'], s: ['[Tool or skill]', '[Tool or skill]'] },
+        { r: 'Quality Engineering Intern', o: 'Porsche Cars North America', d: 'January 2026 to July 2026', b: ['[What you built or improved, with a number if you have one.]', '[Another result.]', '[What you took ownership of.]'], s: ['[Tool or skill]', '[Tool or skill]'] },
+        { r: 'Quality Engineering Intern', o: 'Accurus Aerospace', d: 'August 2025 to December 2025', b: ['[Result.]', '[Result.]'], s: ['[Tool or skill]', '[Tool or skill]'] },
         { r: '[Club, team or lab]', o: '[Organization]', d: '[Start] to [End]', b: ['[Result.]', '[Result.]'], s: ['[Tool or skill]'] }];
       sheetBody.innerHTML = '<p class="sp-hint">Pick a drawer. It slides open on the tool chest.</p>' + listHtml(J.map(function (j, i) { return '<b>Drawer ' + (i + 1) + '</b> ' + j.r + ', ' + j.o; })) +
         '<div class="sp-card" id="jd"></div>';
