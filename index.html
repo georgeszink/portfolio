@@ -310,7 +310,7 @@ window.GP = (function () {
           lessons: ['Simulating the flight first gave me a predicted apogee and a stability check, so launch day was a test of the design, not a guess.'],
           skills: ['Rocket Design', 'Mechanical Assembly', 'Aerodynamics', 'Technical Documentation', 'Testing', 'Safety Procedures'] },
 
-        { n: 'Welding', st: 'Completed', role: 'Welding Student', team: 'Individual', cat: 'Technical Training', img: ['weld.jpg'],
+        { n: 'Welding', st: 'Completed', role: 'Welding Student', team: 'Technical Training', cat: 'Technical Training', img: ['weld.jpg'],
           overview: 'Completed formal GMAW welding training and developed hands-on fabrication experience across multiple welding positions and material-preparation processes. Welding has supported my interest in building and understanding mechanical systems from the ground up.',
           goal: 'Build real metal fabrication skills so I can make, and design for, the parts I build.',
           req: ['Produce sound welds in the flat, horizontal, vertical, and overhead positions', 'Pass 180-degree bend-strip tests on welded samples', 'Use MIG short-circuit and spray-transfer processes correctly', 'Prepare material with oxyfuel cutting, plasma cutting, and carbon arc gouging'],
@@ -325,19 +325,19 @@ window.GP = (function () {
           overview: 'Contributed to HEART, UGA Rocketry’s student-built 3U CubeSat payload, which used a simulated heart-valve system to evaluate aortic blood flow under rocket acceleration loads.',
           goal: 'Fly a payload that tests how simulated aortic blood flow through a heart valve responds to rocket acceleration loads.',
           req: ['Fit the 3U CubeSat format inside the 6-inch body tube', 'Survive launch and recovery loads', 'Record payload data during flight', 'Integrate with the rocket for the 10,000-foot COTS category'],
-          did: ['Contributed to payload integration and testing', 'Helped document the payload design', 'Supported the team through the competition launch'],
+          did: ['Contributed to payload integration and testing', 'Helped document the payload design'],
           results: [['10,201 ft', 'Apogee (10,000 ft target)'], ['5th / 143', 'Overall at IREC'], ['2nd / 79', '10k COTS category']],
           sh: 'Payload and Flight Details', specs: [{ n: 'Payload Size', t: 'A 3U CubeSat-format payload developed through UGA Rocketry to fit within the 6-inch body tube.' }, { n: 'IREC Competition Results', t: 'UGA placed 5th out of 143 teams overall and 2nd out of 79 teams in the 10,000-foot COTS category.' }, { n: 'Flight Performance', t: 'Our team aimed for an apogee of exactly 10,000 feet and reached 10,201 feet.' }, { n: 'Post-Launch Observation', t: 'The payload battery depleted during an approximately three-hour launch delay and failed to record payload-specific data.' }],
           lessons: ['The payload battery ran out during a three-hour launch delay, so no payload data was recorded. Next time: size the power budget for worst-case pad delays and add a way to power on or charge the payload late in the countdown.', 'A rocket can fly well and the mission can still miss its goal. Ground operations and waiting on the pad belong in the requirements too.'],
-          skills: ['Systems Engineering', 'Payload Integration', 'Testing', 'Team Collaboration', 'Technical Documentation'] },
+          skills: ['Systems Engineering', 'Payload Integration', 'Testing', 'Team Collaboration', 'Aerospace Engineering', 'Rocketry', 'Technical Documentation'] },
 
         // Placeholder for the next personal project. Once you pick it, rename it, 
         // add photos, and fill in req, did, results, specs, and skills like the projects above.
-        { n: 'Next Personal Project', st: 'In Progress', role: 'Designer and Builder', team: 'Solo', cat: 'Personal Project', img: [],
-          overview: 'My next side project is in the planning stage. Like the go-kart, it will be something I choose, design, build, and test on my own time, outside of class and team commitments.',
-          goal: 'Take on a project that stretches my design, fabrication, and testing skills, and document it here from the first sketch to the final results.',
+        { n: 'Rocket Thrust Vectoring', st: 'In Progress', role: 'Designer and Builder', team: 'Solo', cat: 'Personal Project', img: [],
+          overview: 'My next project I am looking to explore is an Arduino-controlled system that utilizes servo-motors to actuate a model rocket motor under fire to different directions.',
+          goal: 'Measure the load of the rocket thrust in addition to controling the direction for simulated stabilization.',
           lh: 'The Plan',
-          lessons: ['Choose the project and define its requirements', 'Design and analyze it in CAD', 'Build, test, and iterate', 'Post the results, data, and lessons learned here'] }
+          lessons: ['Define Requirements and Measurable Values', 'Research Similar Projects and Control Systems', 'Build, Test, and Iterate', 'Post the Results, Data, and Lessons Learned Here'] }
       ];
       // Order: In Progress at the top, then Completed (order within each group follows the list above)
       var RANK = { 'In Progress': 0, 'Completed': 1 };
